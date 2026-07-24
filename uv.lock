@@ -236,14 +236,14 @@ wheels = [
 
 [[package]]
 name = "braintree"
-version = "4.31.0"
+version = "4.45.0"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "requests", marker = "platform_python_implementation != 'PyPy'" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/c4/0b/aa7b9074d0758165953ef6c62a96aacec888fd57138e0eb3f25be9515e67/braintree-4.31.0.tar.gz", hash = "sha256:de383469ae0f824efba7e2d726c13927090d6a9305e1c49de1cb258b2868d43d", size = 103599, upload-time = "2024-10-29T17:31:57.906Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/9c/39/ea1ac55a9fb2803e5664ae43cd462a9ce33cbdac7babab7c82c74be09de4/braintree-4.45.0.tar.gz", hash = "sha256:abfc4562d3e6bef3e1aa84240fd5b610dc050daf21c415ca0793ca4ffa4e9c55", size = 112787, upload-time = "2026-06-16T18:11:24.826Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/26/88/9397720744fc5f795eebbdbd3dd25daa394c31423929026626d22f85fb2d/braintree-4.31.0-py2.py3-none-any.whl", hash = "sha256:426011f92418703809007f387c3ce13b03535ad6f67244171ff2b417369e3693", size = 149758, upload-time = "2024-10-29T17:31:56.269Z" },
+    { url = "https://files.pythonhosted.org/packages/34/f0/400915de7d4f57776888aee3d507d1cbbedad090d0080f1802dd269b836a/braintree-4.45.0-py2.py3-none-any.whl", hash = "sha256:61a938e611afa28c6ed1da6ea273fc1888cbd5f0a1a902ad0d2984cefbc7a74a", size = 175428, upload-time = "2026-06-16T18:11:23.549Z" },
 ]
 
 [[package]]
@@ -2650,7 +2650,7 @@ requires-dist = [
     { name = "babel", specifier = ">=2.8,<2.18" },
     { name = "boto3", specifier = "~=1.43" },
     { name = "botocore", specifier = "~=1.42" },
-    { name = "braintree", specifier = ">=4.2,<4.32" },
+    { name = "braintree", specifier = ">=4.45.0,<4.46" },
     { name = "celery", extras = ["redis", "sqs"], specifier = ">=5.6.3,<6.0.0" },
     { name = "cryptography", specifier = ">=46.0.7,<47" },
     { name = "dj-database-url", specifier = ">=2,<3" },
