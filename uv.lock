@@ -2362,11 +2362,11 @@ wheels = [
 
 [[package]]
 name = "pywatchman"
-version = "2.0.0"
+version = "4.0.0"
 source = { registry = "https://pypi.org/simple" }
-sdist = { url = "https://files.pythonhosted.org/packages/cf/39/fc10dd952ac72a3a293936cd66a4551fdeb9012d2db99234a376100641ce/pywatchman-2.0.0.tar.gz", hash = "sha256:25354d9e3647f94411a4c13e510c83a1ceecc17977b0525ba41b16e7019c7b0c", size = 40570, upload-time = "2024-03-02T01:35:25.514Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/38/71/343c1ecc70bf32726c33c1cdcb999f27e27bc1d181118bcdafaf360b767a/pywatchman-4.0.0.tar.gz", hash = "sha256:2dea10710160c6f6bcd220c49a27895234897cfdec62c5b1098f6a0ee4edd79a", size = 40906, upload-time = "2026-06-12T17:00:35.871Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/51/7f/5d68d803489770cffa5d2b44be99b978c866f8a4d8e835f9da850415ed8a/pywatchman-2.0.0-cp312-cp312-macosx_14_0_arm64.whl", hash = "sha256:51c2b4c72bea6b9fd90caf20759f5bc47febf0fd27bf2f247b87c66e2f6bab02", size = 52557, upload-time = "2024-03-02T01:35:21.326Z" },
+    { url = "https://files.pythonhosted.org/packages/21/55/3e0b28c67548a6662a3abf2c8663ce1496550dbb716c48886e90a4fa01de/pywatchman-4.0.0-cp312-cp312-macosx_11_0_arm64.whl", hash = "sha256:aa63e2c73a75a49b183c9efc5e1e6c8e984a0258123be8c7b6b53a31c5039f38", size = 52597, upload-time = "2026-06-12T17:00:31.316Z" },
 ]
 
 [[package]]
@@ -2739,7 +2739,7 @@ dev = [
     { name = "pytest-recording", specifier = ">=0.13.0,<0.14" },
     { name = "pytest-socket", specifier = ">=0.7.0,<0.8" },
     { name = "pytest-xdist", specifier = ">=3.0.2,<4" },
-    { name = "pywatchman", specifier = ">=2.0.0,<3" },
+    { name = "pywatchman", specifier = ">=4.0.0,<5" },
     { name = "ruff", specifier = ">=0.12.2,<0.13" },
     { name = "types-certifi", specifier = ">=2021.10.8,<2022" },
     { name = "types-freezegun", specifier = ">=1.1.7,<2" },
